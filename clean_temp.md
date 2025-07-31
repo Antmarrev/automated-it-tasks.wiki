@@ -18,6 +18,8 @@ python scripts/clean_temp.py --dry-run
 # Ejecución real
 python scripts/clean_temp.py
 
+´´´
+
 🌍 Compatibilidad
 ✅ Windows
 ✅ Linux
