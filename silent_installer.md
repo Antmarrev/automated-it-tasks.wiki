@@ -55,11 +55,10 @@ Si el código de error es 2147943623, se interpreta como instalación cancelada 
 Codificación forzada a UTF-8 para compatibilidad con emojis y acentos
 
 🧪 Resultado esperado
-yaml
-Copiar
-Editar
+```yaml
 [OMITIDA] Ya instalada: Microsoft.VisualStudioCode
 [SIMULACION] Se instalaria: Git.Git
 📦 Instalando Mozilla.Firefox...
 ✅ Mozilla.Firefox instalado correctamente
 ⚠️ Instalación cancelada por el usuario: Notepad++.Notepad++
+```
