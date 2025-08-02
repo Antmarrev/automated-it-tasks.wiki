@@ -34,18 +34,17 @@ Microsoft.VisualStudioCode
 Git.Git
 Notepad++.Notepad++
 Puedes comentar líneas usando #.
+```
 
 💻 Uso del script
 Simulación (dry run):
-bash
-Copiar
-Editar
+```bash
 python scripts/silent_installer.py --dry-run
+```
 Instalación real:
-bash
-Copiar
-Editar
+```bash
 python scripts/silent_installer.py
+```
 📎 Notas técnicas
 Usa winget install --id <ID> -e --silent
 
