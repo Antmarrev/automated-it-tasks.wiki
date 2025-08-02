@@ -46,11 +46,11 @@ Instalación real:
 python scripts/silent_installer.py
 ```
 📎 Notas técnicas
-Usa winget install --id <ID> -e --silent
+Usa `winget install --id <ID> -e --silent`
 
-Verifica instalación previa con winget list --id
+Verifica instalación previa con `winget list --id`
 
-Si el código de error es 2147943623, se interpreta como instalación cancelada por el usuario
+Si el código de error es `2147943623`, se interpreta como instalación cancelada por el usuario
 
 Codificación forzada a UTF-8 para compatibilidad con emojis y acentos
 
