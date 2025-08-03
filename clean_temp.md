@@ -18,16 +18,19 @@ python scripts/clean_temp.py --dry-run
 # Ejecución real
 python scripts/clean_temp.py
 ```
+---
 
-
-🌍 Compatibilidad
+## 🌍 Compatibilidad
 ✅ Windows
 ✅ Linux
 ✅ macOS
 
-📎 Notas
+---
+
+## 📎 Notas
+
 Usa pathlib y argparse
 
 Gestiona errores (archivos en uso, sin permisos)
 
-Usa sys.stdout.reconfigure() para soportar emojis y UTF-8
+Usa `sys.stdout.reconfigure()` para soportar emojis y UTF-8
