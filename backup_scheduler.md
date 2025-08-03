@@ -30,7 +30,10 @@ Crea una copia completa con timestamp y guarda un registro de cada ejecución en
   "destino": "C:/ruta/a/destino"
 }
 ```
-💻 Uso del script
+
+---
+
+##💻 Uso del script
 Simulación:
 ```bash
 python scripts/backup_scheduler.py --dry-run
@@ -39,7 +42,10 @@ Ejecución real:
 ```bash
 python scripts/backup_scheduler.py
 ```
-📎 Notas técnicas
+
+---
+
+##📎 Notas técnicas
 Usa `shutil.copytree` para copiar la estructura completa
 
 El timestamp en el nombre permite backups múltiples sin sobreescritura
@@ -48,7 +54,9 @@ Los errores y confirmaciones se registran en `backup_log.txt`
 
 Usa UTF-8 para evitar problemas con acentos
 
-📌 Ejemplo de log
+---
+
+##📌 Ejemplo de log
 ```yaml
 [2025-08-02 10:30:17] Backup creado: C:/Backups/backup_2025-08-02_10-30-17
 [2025-08-02 10:33:40] ERROR al crear backup: No such file or directory
