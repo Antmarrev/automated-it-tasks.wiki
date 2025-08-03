@@ -36,7 +36,9 @@ Notepad++.Notepad++
 Puedes comentar líneas usando #.
 ```
 
-💻 Uso del script
+---
+
+## 💻 Uso del script
 Simulación (dry run):
 ```bash
 python scripts/silent_installer.py --dry-run
@@ -45,7 +47,10 @@ Instalación real:
 ```bash
 python scripts/silent_installer.py
 ```
-📎 Notas técnicas
+
+---
+
+## 📎 Notas técnicas
 Usa `winget install --id <ID> -e --silent`
 
 Verifica instalación previa con `winget list --id`
@@ -54,7 +59,9 @@ Si el código de error es `2147943623`, se interpreta como instalación cancelad
 
 Codificación forzada a UTF-8 para compatibilidad con emojis y acentos
 
-🧪 Resultado esperado
+---
+
+## 🧪 Resultado esperado
 ```yaml
 [OMITIDA] Ya instalada: Microsoft.VisualStudioCode
 [SIMULACION] Se instalaria: Git.Git
