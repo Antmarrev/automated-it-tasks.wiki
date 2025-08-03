@@ -7,6 +7,7 @@ Este espacio documenta cada script, su uso, ejemplos y decisiones técnicas.
 
 - [🧹 Limpieza de temporales (`clean_temp.py`)](clean_temp)
 - [📦 Instalador silencioso (`silent_installer.py`)](silent_installer)
+- [💾 Backup automático (`backup_scheduler.py`)](backup_scheduler)
 
 ## 📆 Plan de trabajo
 
