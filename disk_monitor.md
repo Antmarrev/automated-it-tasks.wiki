@@ -41,7 +41,7 @@ python scripts/disk_monitor.py --path D:\
    Total: 476.94 GB
    Usado: 411.38 GB (86.27%)
    Estado: 🟠 ADVERTENCIA
-
+```
 ---
 
 ## 📎 Notas técnicas
