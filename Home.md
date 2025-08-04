@@ -15,7 +15,7 @@ Este espacio documenta cada script, su uso, ejemplos y decisiones técnicas.
 ## 🚀 Ejecución automática
 El proyecto incluye dos utilidades para ejecutar todo de forma sencilla:
 
-✅ run_all.py
+### ✅ run_all.py
 Ejecuta todos los scripts del proyecto en orden:
 
 ```bash
@@ -26,7 +26,7 @@ Para simular sin realizar cambios:
 python run_all.py --dry-run
 ```
 
-⚙️ `setup.bat`
+### ⚙️ `setup.bat`
 Instalador automático para Windows:
 
 Crea un entorno virtual (`venv`)
